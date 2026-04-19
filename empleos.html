@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./global.css">
+    <link rel="stylesheet" href="./empleos.css">
+    <script type="module" src="./empleos.js"></script>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+    <title>Empleos | ConectarTrabajo</title>
+</head>
+<body>
+    <header>
+        <div class="headerLogoContainer">
+            <a href="/" class="headerLink homeLink">
+                <svg class="headerLogo"><use href="logo.svg"></use></svg>
+                <h3 class="headerSiteName">Conectar <span>Trabajo</span></h3>
+            </a>
+        </div>
+
+        <nav>
+            <a href="" class="headerLink">Buscar</a>
+            <a href="empleos.html" class="headerLink">Empleos</a>
+            <a href="" class="headerLink">Empresas</a>
+            <a href="" class="headerLink">Salarios</a>
+        </nav>
+
+        <div class="headerControlsContainer">
+            <a href="" class="headerLink postJobLink">Publicar un empleo</a>
+            <a href="" class="headerLink loginLink">Iniciar sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="jobs">
+            <header>
+                <h1>Encuentra tu próximo trabajo</h1>
+                <p>Explora miles de oportunidades en el sector tecnológico.</p>
+
+                <search>
+                    <form>
+                        <div class="searchInputContainer">
+                            <svg class="icon"><use href="sprite.svg#search"></use></svg>
+                            <input type="search" placeholder="Buscar trabajos, empresas o habilidades" />
+                        </div>
+
+                        <menu>
+                            <select id="techSelect" name="tecnologia">
+                                <option value="">Tecnología</option>
+                                <option value="javascript">JavaScript</option>
+                                <option value="node">Node.JS</option>
+                                <option value="react">React</option>
+                                <option value="python">Python</option>
+                                <option value="mobile">Mobile</option>
+                            </select>
+
+                            <select id="locationSelect" name="modalidad">
+                                <option value="">Ubicación</option>
+                                <option value="remoto">Remoto</option>
+                                <option value="bsas">Buenos Aires</option>
+                                <option value="misiones">Misiones</option>
+                                <option value="ushuaia">Ushuaia</option>
+                                <option value="cordoba">Córdoba</option>
+                            </select>
+
+                            <select id="expSelect" name="nivel">
+                                <option value="">Nivel de experiencia</option>
+                                <option value="junior">Junior</option>
+                                <option value="mid">Mid Senior</option>
+                                <option value="senior">Senior</option>
+                            </select>
+                        </menu>
+                    </form>
+                </search>
+            </header>
+
+            <footer>
+                <h2>Resultados de búsqueda</h2>
+
+                <ul></ul>
+
+                <nav>
+                    <a href=""><svg class="icon"><use href="sprite.svg#chevron"></use></svg></a>
+                    <a href="" class="currentPage">1</a>
+                    <a href="">2</a>
+                    <a href="">3</a>
+                    <a href="">4</a>
+                    <a href="">5</a>
+                    <a href=""><svg class="icon"><use href="sprite.svg#chevron"></use></svg></a>
+                </nav>
+            </footer>
+        </section>
+    </main>
+
+    <footer>
+        <small>&copy; ConectarTrabajo. Todos los derechos reservados.</small>
+    </footer>
+</body>
+</html>
